@@ -7,4 +7,4 @@ Przyjęte konwencje:
 * diagramy tworzymy na stronie draw.io i dodajemy w formacie .png do repozytorium .wiki
 * na bieżąco aktualizujemy dokumentację na wiki (zwłaszcza dokumentację instalacji środowiska developerskiego - README.md)
 * na bieżaco piszemy testy jednostkowe
-* aplikację nazywamy fbCalendar
+* aplikację nazywamy FBCalendar
