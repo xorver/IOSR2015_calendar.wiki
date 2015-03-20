@@ -5,3 +5,4 @@ Przyjęte konwencje:
 * każdy commit piszemy w języku angielskim (z dużej litery, bez kropek) i tagujemy ID issue np. 
 #2 Add README.md
 * diagramy tworzymy na stronie draw.io i dodajemy w formacie .png do repozytorium .wiki
+* na bieżąco aktualizujemy dokumentację na wiki (zwłaszcza dokumentację instalacji środowiska developerskiego)
