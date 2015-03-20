@@ -12,18 +12,19 @@ Na główne funkcjonalności systemu składają się:
 - wizualizacja wydarzeń na mapie
 - organizowanie wydarzeń w kalendarzu
 - usuwanie i edycja utworzonych wydarzeń
+- współdzielenie kalendarzy pomiędzy użytkownikami
 
 ## Wykorzystane technologie i narzędzia
 
 - Java 8
-- MongoDB
 - FacebookAPI
-- GlassFish
+- MongoDB
 - Git
-- Spring MVC: jako framework to tworzenia aplikacji webowych
-- Spring Security: do zarządzania dostępem i użytkownikami
-- Apache Maven: jako narzędzie do budowania projektu
-- CoffeeScript: język programowania kompilowany do JavaScriptu pozwalający na uproszczenie oraz skrócenie kodu
-- AngularJS: biblioteka wspomagająca tworzenie aplikacji webowych poprzez realizację wzorca MVC
-- Bower: służący do zarządzania zależnościami
-- Heroku: jako serwer 
+- Spring MVC
+- Spring Security
+- Apache Maven
+- CoffeeScript
+- AngularJS
+- Bower
+- Heroku
+- GlassFish
