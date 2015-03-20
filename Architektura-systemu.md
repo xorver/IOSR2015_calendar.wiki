@@ -1,1 +1,1 @@
-[[diagrams/IOSR_architektura.png]]
+ 
