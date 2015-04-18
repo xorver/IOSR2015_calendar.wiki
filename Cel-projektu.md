@@ -27,4 +27,4 @@ Na główne funkcjonalności systemu składają się:
 - AngularJS
 - Bower
 - Heroku
-- GlassFish
+- Redis
