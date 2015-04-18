@@ -11,3 +11,9 @@
 * przedstawienie bardziej sprecyzowanych funkcjonalności i przypadków użycia
 * omówienie postępów - prezentacja architektury, technologii
 * omówienie planowanego trybu pracy 
+
+**2015.04.15**
+* przedstawienie postępów prac (konfiguracja SpringMVC, MongoDB, AngularJS, deployment aplikacji na Heroku)
+* prezentacja prototypu części webowej aplikacji - widoków kalendarza oraz mapy
+* omówienie zastosowanych dotąd narzędzi i technologii 
+* dyskusja na temat planowanych kolejnych kroków
