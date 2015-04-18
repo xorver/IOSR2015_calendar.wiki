@@ -12,3 +12,5 @@
 * stworzenie szkieletu projektu w technologii Spring MVC
 * konfiguracja deploymentu aplikacji na cloud Heroku
 * dodanie bazy danych Redis jako rozproszony cache sesji użytkownika
+* integracja z Facebook API
+* logowanie z użyciem Facebook connect
