@@ -1,4 +1,4 @@
-Przyjęte konwencje:
+### Przyjęte konwencje:
 * każde issue posiada osobny branch o nazwie zgodnej z ID (np origin/CAL-2)
 * tworzymy pull-request dla każdego issue
 * do brancha master mergujemy branche, które przeszły przez code-review
