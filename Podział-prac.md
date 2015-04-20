@@ -8,7 +8,7 @@
 * konfiguracja i zintegrowanie ze Spring MVC bazy dany MongoDB
 * konfiguracja połączenia z bazą na Heroku
 * integracja map google
-* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń z użyciem geolokacji
+* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń na Facebooku z użyciem geolokacji
 * filtrowanie wydarzeń na mapie
 
 ### Paulina Karp
