@@ -1,9 +1,11 @@
 ### Łukasz Cieśla
-* integracja map google
-* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń z użyciem geolokacji
 
 ### Sylwia Gąsior
-* konfiguracja i zintegrowanie ze Spring MVC bazy danyc MongoDB
+* konfiguracja i zintegrowanie ze Spring MVC bazy dany MongoDB
+* konfiguracja połączenia z bazą na Heroku
+* integracja map google
+* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń z użyciem geolokacji
+* filtrowanie wydarzeń na mapie
 
 ### Paulina Karp
 * integracja z AngularJS
