@@ -13,6 +13,9 @@
 
 ### Paulina Karp
 * integracja z AngularJS
+* szkielet części front endowej aplikacji z wykorzystaniem AngularJS i CoffeeScript
+* konfiguracja Bower
+* widok listy utworzonych wydarzeń
 
 ### Tomasz Lichoń
 * stworzenie szkieletu projektu w technologii Spring MVC
