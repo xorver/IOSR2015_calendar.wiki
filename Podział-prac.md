@@ -1,4 +1,8 @@
 ### Łukasz Cieśla
+* stworzenie widoku kalendarza
+* możliwość tworzenia wydarzeń
+* zapisywanie wydarzeń w bazie danych
+* dodawanie wydarzeń na Facebooku
 
 ### Sylwia Gąsior
 * konfiguracja i zintegrowanie ze Spring MVC bazy dany MongoDB
