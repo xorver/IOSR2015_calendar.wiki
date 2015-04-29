@@ -14,6 +14,11 @@
 
 **2015.04.15**
 * przedstawienie postępów prac (konfiguracja SpringMVC, MongoDB, AngularJS, deployment aplikacji na Heroku)
-* prezentacja prototypu części webowej aplikacji - widoków kalendarza oraz mapy
+* prezentacja prototypu części webowej aplikacji - szablonu strony, widoków kalendarza oraz mapy
 * omówienie zastosowanych dotąd narzędzi i technologii 
 * dyskusja na temat planowanych kolejnych kroków
+
+**2015.04.29**
+* przedstawienie postępów prac (konfiguracja Redis, integracja z FacebookAPI, usunięcie zależności i skompilowanych plików z repozytorium, podstawowy model danych)
+* prezentacja zmian części webowej (strona główna, logowanie z Facebookiem, strona domowa i panel zarządzania aplikacją)
+* zaplanowanie kolejnego etapu pracy nad projektem
