@@ -23,3 +23,5 @@
 * dodanie bazy danych Redis jako rozproszony cache sesji użytkownika
 * integracja z Facebook API
 * logowanie z użyciem Facebook connect
+* podstawowa konfiguracja Spring Security
+* dodanie testów integracyjnych w technologii HtmlUnit
