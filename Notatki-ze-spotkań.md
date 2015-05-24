@@ -21,7 +21,7 @@
 **2015.04.29**
 * przedstawienie postępów prac (konfiguracja Redis, integracja z FacebookAPI, usunięcie zależności i skompilowanych plików z repozytorium, podstawowy model danych)
 * prezentacja zmian części webowej (strona główna, logowanie z Facebookiem, strona domowa i panel zarządzania aplikacją)
-* zaplanowanie kolejnego etapu pracy nad projektem (testy automatyczne, próba poprawy wydajności, kontynuacja implementacji)
+* zaplanowanie kolejnego etapu pracy nad projektem (testy automatyczne i wydajnościowe, kontynuacja implementacji)
 
 **2015.05.20**
 * przedstawienie postępów prac (logowanie z pomocą Facebook, integracja aplikacji z Facebookiem (zarządzanie wydarzeniami - problem z najnowszą wersją FacebookAPI), testy integracyjne i jednostkowe, testy wydajnościowe)
