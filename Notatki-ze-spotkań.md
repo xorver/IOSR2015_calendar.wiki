@@ -24,7 +24,7 @@
 * zaplanowanie kolejnego etapu pracy nad projektem (testy automatyczne i wydajnościowe, kontynuacja implementacji)
 
 **2015.05.20**
-* przedstawienie postępów prac (logowanie z pomocą Facebook, integracja aplikacji z Facebookiem (zarządzanie wydarzeniami - problem z najnowszą wersją FacebookAPI), testy integracyjne i jednostkowe, testy wydajnościowe)
+* przedstawienie postępów prac (logowanie z pomocą Facebook, integracja aplikacji z Facebookiem (zarządzanie wydarzeniami - problem z najnowszą wersją FacebookAPI), testy integracyjne i jednostkowe, testy wydajnościowe, podstawowa konfiguracja Spring Security)
 * prezentacja zmian części webowej (wyświetlanie wydarzeń na mapie)
 * dyskusja na temat dostępu - baza danych - pobieranie jedynie wydarzeń danego użytkownika
 * zaplanowanie kolejnego, końcowego etapu (geolokalizacja - spike, raport z testów wydajnościowych)
