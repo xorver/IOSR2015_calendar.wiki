@@ -3,13 +3,16 @@
 * możliwość tworzenia wydarzeń
 * zapisywanie wydarzeń w bazie danych
 * dodawanie wydarzeń na Facebooku
+* filtrowanie wydarzeń na mapie
 
 ### Sylwia Gąsior
 * konfiguracja i zintegrowanie ze Spring MVC bazy dany MongoDB
 * konfiguracja połączenia z bazą na Heroku
 * integracja map google
-* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń na Facebooku z użyciem geolokacji
-* filtrowanie wydarzeń na mapie
+* stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń z użyciem geolokacji
+* stworzenie panelu z formularzem tworzenia i listą wszystkich wydarzeń
+* umożliwienie edycji i usuwania wydarzeń
+* umożliwienie zapraszania na wydarzenia oraz stworzenie widoku odpowiadania na zaproszenia
 
 ### Paulina Karp
 * integracja z AngularJS
