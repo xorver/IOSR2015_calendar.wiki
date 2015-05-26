@@ -12,3 +12,7 @@ Każdy ze scenariuszy wykonano dwukrotnie: symulując korzystanie z systemu prze
 
 ## Wyniki
 
+* Pięciu użytkowników zapisujących dane
+
+ 
+
