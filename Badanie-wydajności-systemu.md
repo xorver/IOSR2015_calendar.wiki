@@ -12,7 +12,7 @@ Każdy ze scenariuszy wykonano dwukrotnie: symulując korzystanie z systemu prze
 
 ## Jak czytać wyniki
 
-Poniżej zamieszczone zostały wyniki zebrane podczas badania wydajności systemu. W tabelach znajdują się dane dotyczące średniego, maksymalnego oraz minimalnego czasu wykonania zadania, jego odchylenie standardowe. Ponadto znajdziemy tam informację na temat przepustowości w pytaniach na sekundę oraz w kilobajtach na sekundę. Ostatnia kolumna mówi o średniej ilości bitów przesłanych w ramach jednego zapytanie.
+Poniżej zamieszczone zostały wyniki zebrane podczas badania wydajności systemu. W tabelach znajdują się dane dotyczące średniego, maksymalnego i minimalnego czasu wykonania pojedynczego zapytania oraz jego odchylenie standardowe. Ponadto znajdziemy tam informację na temat przepustowości w zapytaniach na sekundę oraz w kilobajtach na sekundę. Ostatnia kolumna mówi o średniej ilości bitów przesłanych w ramach jednego zapytania.
 
 Jak podaje dokumentacja przepustowość liczona jest jako całkowity czas eksperymentu (od rozpoczęcia pierwszej do zakończenia ostatniej próby). Także zawarte są w nim wszystkie przerwy pomiędzy zapytaniami, co symuluje realne obciążenie serwera.
 
