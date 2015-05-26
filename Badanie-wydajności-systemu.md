@@ -1,6 +1,6 @@
 ##  Użyte narzędzie
 
-Do przeprowadzenia badania wydajności zaimplementowanego systemu użyto _Apache JMeter_ (dostępne na stronie: http://jmeter.apache.org). Pozwala na wygodne konfigurowanie testów wydajnościowych przedstawiając wyniki w wygodnej do analizy formie.
+Do przeprowadzenia badania wydajności zaimplementowanego systemu użyto _Apache JMeter_ (dostępny na stronie: http://jmeter.apache.org). Pozwala na wygodne konfigurowanie testów wydajnościowych przedstawiając wyniki w wygodnej do analizy formie.
 
 ## Przebieg badania
 
