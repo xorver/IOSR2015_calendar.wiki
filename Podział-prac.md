@@ -2,7 +2,6 @@
 * stworzenie widoku kalendarza
 * możliwość tworzenia wydarzeń
 * zapisywanie wydarzeń w bazie danych
-* dodawanie wydarzeń na Facebooku
 * filtrowanie wydarzeń na mapie
 
 ### Sylwia Gąsior
@@ -12,7 +11,7 @@
 * stworzenie widoku mapy, pozwalającego na tworzenie i oznaczanie istniejących wydarzeń z użyciem geolokacji
 * stworzenie panelu z formularzem tworzenia i listą wszystkich wydarzeń
 * umożliwienie edycji i usuwania wydarzeń
-* umożliwienie zapraszania na wydarzenia oraz stworzenie widoku odpowiadania na zaproszenia
+* umożliwienie zapraszania na wydarzenia
 
 ### Paulina Karp
 * integracja z AngularJS
