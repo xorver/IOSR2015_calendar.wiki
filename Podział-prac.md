@@ -1,8 +1,9 @@
 ### Łukasz Cieśla
 * stworzenie widoku kalendarza
-* możliwość tworzenia wydarzeń
+* możliwość tworzenia oraz edycji wydarzeń z widoku kalendarza
 * zapisywanie wydarzeń w bazie danych
-* filtrowanie wydarzeń na mapie
+* filtrowanie wyświetlanych wydarzeń
+* przeprowadzenia badania wydajności systemu
 
 ### Sylwia Gąsior
 * konfiguracja i zintegrowanie ze Spring MVC bazy dany MongoDB
