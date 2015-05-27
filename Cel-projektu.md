@@ -10,6 +10,7 @@ Na główne funkcjonalności systemu składają się:
 - tworzenie wydarzeń z poziomu mapy
 - tworzenie wydarzeń w kalendarzu
 - zapraszanie znajomych do utworzonych wydarzeń
+- odpowiadanie na zaproszenia lokalnie i na facebooku
 - wizualizacja wydarzeń na mapie
 - organizowanie wydarzeń w kalendarzu
 - usuwanie i edycja utworzonych wydarzeń
