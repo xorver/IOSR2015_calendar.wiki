@@ -21,8 +21,8 @@ Poniżej każdej z tabel znajduje się wykres pokazujący zmiany poszczególnych
 ## Wyniki
 
 * Pięciu użytkowników zapisujących dane
-<<5u-user>>
-<<5u-user-wyk>>
+[[diagrams/test/5u-user.png]]
+[[diagrams/test/5u-user-wyk.png]]
 
 * Dwudziestu użytkowników zapisujących dane
 <<20u-user>>
