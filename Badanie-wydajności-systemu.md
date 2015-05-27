@@ -25,24 +25,22 @@ Poniżej każdej z tabel znajduje się wykres pokazujący zmiany poszczególnych
 [[diagrams/test/5u-user-wyk.png]]
 
 * Dwudziestu użytkowników zapisujących dane
-<<20u-user>>
-<<20u-user-wyk>>
+[[diagrams/test/20u-user.png]]
+[[diagrams/test/20u-user-wyk.png]]
 
 * Pięciu użytkowników czytających dane
-<<5u-event>>
-<<5u-event-wyk>>
+[[diagrams/test/5u-event.png]]
+[[diagrams/test/5u-event-wyk.png]]
 
 * Dwudziestu użytkowników czytających dane
-<<20u-event>>
-<<20u-event-wyk>>
+[[diagrams/test/20u-event.png]]
+[[diagrams/test/20u-event-wyk.png]]
 
 * Pięciu użytkowników w pełni korzystających z systemu
-<<5u-sum>>
-<<5u-sum-wyk>>
+[[diagrams/test/5u-sum.png]]
+[[diagrams/test/5u-sum-wyk.png]]
 
 * Dwudziestu użytkowników w pełni korzystających z systemu
-<<20u-sum>>
-<<20u-sum-wyk>>
-
+[[diagrams/test/20u-sum.png]]
+[[diagrams/test/20u-sum-wyk.png]]
  
-
