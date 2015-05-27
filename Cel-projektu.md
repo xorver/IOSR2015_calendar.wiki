@@ -32,3 +32,4 @@ Na główne funkcjonalności systemu składają się:
 - Redis
 - Karma
 - Apache JMeter
+- Junit
