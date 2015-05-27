@@ -30,3 +30,5 @@ Na główne funkcjonalności systemu składają się:
 - Bower
 - Heroku
 - Redis
+- Karma
+- Apache JMeter
