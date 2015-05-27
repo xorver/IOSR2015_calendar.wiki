@@ -18,10 +18,11 @@
 * integracja z AngularJS
 * szkielet części front endowej aplikacji z wykorzystaniem AngularJS i CoffeeScript
 * konfiguracja Bower
-* instalacja zależności bower na heroku
-* transpilacja plików Coffeescript na heroku
+* umożliwienie instalacji zależności bower na heroku
+* umożliwienie transpilacji plików Coffeescript na heroku
 * unit testy serwisów
 * integracja lokalnych wydarzeń z wydarzeniami z Facebooka
+* stworzenie widoku skrzynki zaproszeń wraz z umożliwieniem odpowiedzi a także zmiany odpowiedzi z poziomu edycji wydarzenia
 
 ### Tomasz Lichoń
 * stworzenie szkieletu projektu w technologii Spring MVC
