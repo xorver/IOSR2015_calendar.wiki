@@ -10,7 +10,7 @@ Na potrzeby testów wydajnościowych przygotowano trzy scenariusze. Jeden obejmu
 
 Każdy ze scenariuszy wykonano dwukrotnie: symulując korzystanie z systemu przez pięciu, a następnie przez dwudziestu użytkowników. W każdym przypadku sumaryczna liczba operacji wynosiła dwa tysiące.
 
-## Jak czytać wyniki
+## Prezentacja wyników
 
 Poniżej zamieszczone zostały wyniki zebrane podczas badania wydajności systemu. W tabelach znajdują się dane dotyczące średniego, maksymalnego i minimalnego czasu wykonania pojedynczego zapytania oraz jego odchylenie standardowe. Ponadto znajdziemy tam informację na temat przepustowości w zapytaniach na sekundę oraz w kilobajtach na sekundę. Ostatnia kolumna mówi o średniej ilości bitów przesłanych w ramach jednego zapytania.
 
